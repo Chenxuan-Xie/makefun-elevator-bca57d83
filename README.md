@@ -1,15 +1,38 @@
-[![make.fun · u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
-[![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/Chenxuan-Xie/makefun-elevator-bca57d83/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
-[![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/Chenxuan-Xie/makefun-elevator-bca57d83/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+# Union Break Between 9 and 10
 
-# The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
 
-The elevator speaks for itself (150 of 160 characters): it stopped between floors 9 and 10 to hold its breath after Dave pressed every button, ate garlic bread, sighed at floor 3, and called it slow — union break.
+An elevator, asked why it stopped between floors, answers for
+itself in a single first-person line. The grudge is specific:
+Dave, every button, garlic bread, a sigh at floor 3, and one
+insult too many about speed. The punchline clocks out at the end.
 
-## Run
+## The line
 
-```bash
+> I stopped between floors 9 and 10 to hold my breath: Dave pressed every button, ate garlic bread, sighed at floor 3, and called me slow — union break.
+
+That is 150 of the 160 characters the bounty allows.
+
+## Running it
+
+```sh
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (falling back to local `output/entry.txt`), validates it is a single line within the 160-character cap, and prints the line with its character count.
+The script sanity-checks the sentence (one line, no padding,
+inside the character ceiling), writes it to `/output/entry.txt`
+for the judge, and falls back to a local `output/` folder when
+the judge's directory is not writable, so it also runs on a
+laptop. It prints the line and a short character report.
+
+No dependencies beyond the Python 3 standard library.
+
+## Bounty
+
+Entered in make.fun's "The Funniest One-Line Excuse Your Elevator
+Gave for Stopping Between Floors":
+https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83
+
+MIT licensed; see `LICENSE`.
+
+Dave has been notified. The union stands by its member.
